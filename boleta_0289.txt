@@ -1,0 +1,13 @@
+
+    -------------------
+      BOLETA DE PAGO
+    -------------------
+    Código: 0289
+    Nombre: Nube
+    Salario Base: $10000.00
+    Bonificación: $2000.00
+    Descuento (12%): $2000.00
+    -------------------
+    Sueldo Neto: $10000.00
+    -------------------
+    

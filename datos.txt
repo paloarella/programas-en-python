@@ -1,0 +1,6 @@
+ID,Nombre,Stock,Precio
+1,Laptop,10,1200.5
+2,Teclado,25,45.99
+3,Mouse,30,20.5
+4,Monitor,15,250
+5,Impresora,8,150.75

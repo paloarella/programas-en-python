@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block content %}
+    <h2> Registro </h2>
+    <form method="POST"> 
+        <!-- Todo formulario debe de tener un token de seguridad, django ya trae uno predefinido
+        Para crear un formulario en django. 1. Creas un archivo forms.py con los campos. 
+        2. Se añade en el archivo views.py. 3. Lo pasas a la plantilla register.html -->
+        {% csrf_token %}
+        <!-- Por cada uno de los campos en el archivo form, creará una caja de texto -->
+        {{form.as_p}} 
+        <button type="submit"> Registrar </button>
+    </form>
+{% endblock%}

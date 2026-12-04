@@ -1,0 +1,19 @@
+{% extends 'base/base.html' %}
+{% block content %}
+    <h1 class="mb-3"> Cliente: {{cliente.nombre_completo}} </h1>
+    <a href="{% url 'core:home' %}"> Back🔙 </a>
+    |
+    <a href="{% url 'core:cliente_update' cliente.pk %}"> Editar〰️ </a>
+    |
+    <a href="{% url 'core:cliente_delete' cliente.pk %}"> Delete‼️ </a>
+    <hr/>
+    <p>
+        <strong> Teléfono: </strong>{{cliente.telefono}}
+    </p>
+    <p>
+        <strong> Dirección: </strong>{{cliente.direccion}}
+    </p>
+    <p>
+        <strong> Correo Electrónico: </strong>{{cliente.email}}
+    </p>
+{% endblock %}

@@ -1,0 +1,39 @@
+{% load static %}
+<html lang="en">
+    <head>
+        <title> Crud Clientes </title>
+        <meta charset="utf8" />
+        <meta name="viewport" content="width=device.width, initial-scale=1" />
+        <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.1.0/css/bootstrap.min.css">
+        <link rel="stylesheet" href="{% static 'css/main.css' %}">
+    </head>
+    <body>
+        <nav class="navbar navbar-expand-md bg-dark navbar-dark fixed-top">
+            <div class="container">
+                <a class="navbar-brand" href="#"> Clientes Crud </a>
+
+                <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#collapsibleNavbar">
+                    <span class="navbar-toggler-icon"> </span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="collapsibleNavbar">
+                    <ul class="navbar-nav ml-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="{% url 'core:cliente_create' %}"> Add Clientes </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <main class="container main-content">
+            {% block content%}
+            {% endblock %}
+        </main>
+
+        <footer class="footer">
+            <div class="container"> Mantenimiento de Clientes </div>
+        </footer>
+
+    </body>
+</html>

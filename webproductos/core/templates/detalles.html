@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+{% block content %}
+    <h1 class="header"> {{product.name}} </h1>
+    <div class="detail_container"> 
+            <div class="card">
+                <div class="card-body">
+                    <h2 class="card-title"> {{product.name}} </h2>
+                    <p class="card-text"> {{ product.description|truncatewords:20 }}</p>
+                    <p class="card-text"> <strong> Precio: {{ product.price}}</strong></p>
+                    <a href="{% url 'index' %}" class="btn"> Regresar a Producto </a>
+                </div>
+            </div> 
+    </div>
+{% endblock %}
+

@@ -1,0 +1,2 @@
+Producto: Lapiz, Cantidad: 3, Precio: 0.5, Total: 1.5
+Producto: Cuaderno, Cantidad: 5, Precio: 1.5, Total: 7.5

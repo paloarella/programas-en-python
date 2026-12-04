@@ -1,0 +1,18 @@
+{% extends 'base/base.html' %}
+{% block content %}
+    <h1 class="mb-4">
+        {% if not edit %}
+            🆕  ADD a new Cliente
+        {% else %}
+            ✍🏼 EDIT a Cliente
+        {% endif %}
+    </h1>
+    <form method="post">
+        {% csrf_token %}
+        {{form.as_p}}
+        <div class="">
+            <a href="{% url 'core:home' %}" class="btn btn-secondary"> Back </a>
+            <button class="btn btn-primary" type="submit"> Save </button>
+        </div>
+    </form>
+{% endblock %}

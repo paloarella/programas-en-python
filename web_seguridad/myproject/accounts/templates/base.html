@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head> 
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title> {% block title %} My Site {% endblock %} </title>
+</head>
+<body>
+    <header> 
+        <h1> My Website</h1>
+        <nav> 
+            <ul> 
+                <li> <a href="/"> Home </a> </li>
+                <li> <a href="/accounts/register/"> Register </a> </li>
+                <li> <a href="/accounts/login/"> Login </a> </li>
+                <li> <a href="/accounts/logout/"> Logout </a> </li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="content"> 
+        {% block content %}
+        <!-- Contenido de cada página individual se insertará aquí -->
+        {% endblock %}
+    </div>
+
+    <footer> </footer>
+
+</body>
+</html>
